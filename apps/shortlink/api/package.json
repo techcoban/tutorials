@@ -1,0 +1,10 @@
+{
+  "name": "shortlink-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tiny URL shortener API used in TechOps Mentor tutorials",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "pg": "^8.13.0"
+  }
+}
